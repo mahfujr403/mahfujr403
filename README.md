@@ -4,14 +4,14 @@
 ### **Machine Learning Research Engineer & Full-Stack AI Developer**
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00F2FE&center=true&vCenter=true&random=false&width=720&lines=Machine+Learning+Research+Engineer;Computer+Vision+%26+Deep+Learning+Specialist;OncoVision+AI+%26+Clinical+Diagnostic+LLMs;Aquatic+Epidemiology+%26+Vision+AI;OCR+%26+Handwritten+Text+Recognition;9%2B+Peer-Reviewed+IEEE+%26+Springer+Publications;ICPC+Asia+Dhaka+Regionalist+2023" alt="Typing Headline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00F2FE&center=true&vCenter=true&random=false&width=720&lines=Machine+Learning+Research+Engineer;Computer+Vision+%26+Deep+Learning+Specialist;OncoVision+AI+%26+Clinical+Diagnostic+LLMs;Aquatic+Epidemiology+%26+Vision+AI;OCR+%26+Handwritten+Text+Recognition;10+Peer-Reviewed+IEEE+%26+Springer+Publications;ICPC+Asia+Dhaka+Regionalist+2023" alt="Typing Headline" />
 </a>
 
 <br/>
 
 <p align="center">
   <a href="https://md-mahfujur-rahman.vercel.app"><img src="https://img.shields.io/badge/Live_Portfolio-00F2FE?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
-  <a href="https://scholar.google.com/citations?user=ssuw-WEAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-Citations:_13+-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar" /></a>
+  <a href="https://scholar.google.com/citations?user=ssuw-WEAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-Citations:_15+-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Google Scholar" /></a>
   <a href="https://www.researchgate.net/profile/Md-Mahfujur-Rahman-16"><img src="https://img.shields.io/badge/ResearchGate-Author_Profile-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate" /></a>
   <a href="https://www.linkedin.com/in/mahfujr403/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/mahfujr403"><img src="https://img.shields.io/badge/GitHub-GitHub_Pro-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -39,12 +39,12 @@
 
 I am a **Machine Learning Research Engineer** and **Full-Stack AI Developer** holding a Bachelor of Science in **Computer Science & Engineering (B.Sc. in CSE)** from **Varendra University (VU)** in Rajshahi, Bangladesh. My work connects theoretical algorithmic innovation with scalable, low-latency production engineering.
 
-- 🔬 **Undergraduate Research & Scholarly Impact:** Active undergraduate researcher at Varendra University with **9+ peer-reviewed publications** indexed across **IEEE Xplore** and **Springer Nature** (**13+ citations** on Google Scholar). My research advances applied deep learning, multimodal medical image classification, document intelligence, Indic handwritten OCR, and real-time aquatic epidemiology.
-- 🤖 **OncoVision AI & Clinical Diagnostic Copilot:** Architected an enterprise-level histopathology platform for automated Lung and Colon Cancer classification that integrates a **grounded clinical LLM chatbot** powered by Google Gemini and domain-specific RAG. The system explains inference probabilities, drafts natural-language clinical rationales, and provides verified literature citations under strict medical safety guardrails.
+- 🔬 **Undergraduate Research & Scholarly Impact:** Active undergraduate researcher at Varendra University with **10 peer-reviewed publications** (2 first-author) indexed across **IEEE Xplore** and **Springer Nature** (**15+ citations** on Google Scholar). My research advances applied deep learning, multimodal medical image classification, document intelligence, Indic handwritten OCR, and real-time aquatic epidemiology.
+- 🤖 **OncoVision AI & Clinical Diagnostic Copilot:** Built a full-stack histopathology research platform for automated Lung and Colon Cancer classification that integrates a **grounded clinical LLM chatbot** powered by Google Gemini and domain-specific RAG. The system explains inference probabilities, drafts natural-language clinical rationales, and references retrieved sources from a curated oncology knowledge base. It is a research / decision-support prototype, not clinically validated.
 - 🐟 **Aquatic Epidemiology & Environmental AI:** Engineered a scalable deep learning computer vision framework for real-time fish disease detection, early outbreak prevention, and climate resilience in commercial aquaculture (published at IEEE ICCIT 2025).
-- 👁️ **Computer Vision & OCR Specialization:** Extensive track record in designing custom CNN backbones, Transfer Learning pipelines, and polyarchitectural ensembles for optical character recognition, reaching benchmark-shattering accuracies up to **99.97%** on handwritten digit datasets (NumtaDB).
+- 👁️ **Computer Vision & OCR Specialization:** Extensive track record in designing custom CNN backbones, Transfer Learning pipelines, and polyarchitectural ensembles for optical character recognition, reaching up to **99.97%** accuracy on handwritten digit datasets (NumtaDB).
 - ⚡ **Full-Stack Production Engineering:** Deploying research models into production web applications using **FastAPI**, **React 19 / 18**, and the **MERN Stack**. Experienced in edge optimization (88% TFLite model quantization, decoupled Hugging Face Hub runtime loading, TanStack Query 0ms prefetching, and Vercel edge reverse proxies).
-- 🏆 **Algorithmic Foundations:** Competitive programmer and **ICPC Asia Dhaka Regional Contestant (2023)**. Proficient in designing time- and space-optimal algorithms in C++ and Python to accelerate mission-critical inference pipelines.
+- 🏆 **Algorithmic Foundations:** Competitive programmer and **ICPC Asia Dhaka Regional Contestant (2023)**. Proficient in designing time- and space-optimal algorithms in C++ and Python.
 
 ---
 
@@ -52,7 +52,7 @@ I am a **Machine Learning Research Engineer** and **Full-Stack AI Developer** ho
 
 <div align="center">
 
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Citations:_13+-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=ssuw-WEAAAAJ&hl=en)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Citations:_15+-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=ssuw-WEAAAAJ&hl=en)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Md._Mahfujur_Rahman-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Md-Mahfujur-Rahman-16)
 [![ORCID](https://img.shields.io/badge/ORCID-Academic_Record-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://scholar.google.com/citations?user=ssuw-WEAAAAJ&hl=en)
 
@@ -64,13 +64,11 @@ I am a **Machine Learning Research Engineer** and **Full-Stack AI Developer** ho
    - Pioneering primary dataset collection, deskewing, noise reduction, and projection profile segmentation for Indic and Bangla handwritten scripts.
    - Engineering diversified deep convolutional ensemble networks (VGG19, InceptionV3, DenseNet) that overcome compound script ambiguity and low-fidelity scans, achieving up to **99.97%** accuracy on the NumtaDB benchmark.
 2. **Medical Digital Histopathology & Neuro-Oncology:**
-   - Designing multimodal feature fusion architectures combining complementary spatial representations from **EfficientNetV2** and **ResNet50**, achieving **100% precision and accuracy** in stratifying complex Lung and Colon Cancer biopsy samples.
+   - Designing multimodal feature fusion architectures combining complementary spatial representations from **EfficientNetV2** and **ResNet50**, reporting **100% accuracy** (EfficientNetV2S + ResNet50 fusion) on the lung and colon histopathology benchmark (IEEE ICCIT 2025).
    - Multi-class Brain Tumor MRI scan classification with transfer learning yielding **99.31% accuracy** and **99.35% F1-score**.
 3. **Aquatic Epidemiology & Aquaculture AI:**
-   - Designing scalable deep learning diagnostic frameworks for aquatic pathogen and disease detection, preventing rapid commercial aquaculture outbreaks and bolstering climate-environmental resilience.
-4. **Federated & Privacy-Preserving Machine Learning:**
-   - Algorithmic research on decentralized, federated training across clinical institutions to safeguard patient privacy while addressing statistical non-IID data divergence.
-5. **Attention Transformers & Agro-Economics:**
+   - Designing scalable deep learning image classification frameworks for fish disease detection (99.71% accuracy for the EfficientNetV2B0 + ResNet50 fusion model, IEEE ICCIT 2025), aimed at earlier disease identification in aquaculture.
+4. **Attention Transformers & Agro-Economics:**
    - Applying long-sequence Informer attention transformers to global food commodity price forecasting (World Food Programme datasets) and agroinformatics weather anomaly detection.
 
 ---
@@ -88,6 +86,7 @@ I am a **Machine Learning Research Engineer** and **Full-Stack AI Developer** ho
 | 7 | **Enhancing Face Recognition in Unconstrained Conditions Using Ensemble Deep Learning Models** | **BIM**<br/>`Springer Nature` | **99.86% Ensemble Accuracy** \| **99.52%** DenseNet169 | [![Springer](https://img.shields.io/badge/Springer_Link-0075A2?style=flat-square&logo=springer&logoColor=white)](https://link.springer.com/chapter/10.1007/978-3-032-15764-5_49) |
 | 8 | **Forecasting Food Prices with Transformer Models Using the Informer Approach on WFP Data** | **QPAIN 2026**<br/>`IEEE` | Attention-based Informer outperforming standard baselines | [![IEEE](https://img.shields.io/badge/IEEE_Xplore-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/abstract/document/11545961) |
 | 9 | **Trend and Anomaly Detection of Weather Variables and Their Agro-Implications for Mango Cultivation in Rajshahi** | **QPAIN 2026**<br/>`IEEE` | Multi-model climate anomaly detection for crop resilience | [![IEEE](https://img.shields.io/badge/IEEE_Xplore-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/abstract/document/11545534) |
+| 10 | **Using ENSO Climate Anomalies and Socio-Economic Indicators to Predict Geopolitical Instability: A Comparative Machine Learning Method** | **PECCII 2026**<br/>`IEEE` | Comparative ML (LR, RF, XGBoost, LSTM) on ENSO + socio-economic indicators | [![IEEE](https://img.shields.io/badge/IEEE_Xplore-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/abstract/document/11662031) |
 
 ---
 
@@ -125,7 +124,6 @@ I am a **Machine Learning Research Engineer** and **Full-Stack AI Developer** ho
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini_API-8E75C2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Grounded RAG](https://img.shields.io/badge/Grounded_Clinical_RAG-00F2FE?style=for-the-badge&logo=probot&logoColor=black)
 ![Vector Search](https://img.shields.io/badge/Vector_Search_%26_Embeddings-8B5CF6?style=for-the-badge&logo=databricks&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Strict_Safety_Guardrails-38BDF8?style=for-the-badge)
 
 ### ⚙️ Backend, Microservices & Databases
 ![FastAPI](https://img.shields.io/badge/FastAPI_Async-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -167,12 +165,12 @@ I am a **Machine Learning Research Engineer** and **Full-Stack AI Developer** ho
   <tr>
     <td width="50%" valign="top">
       <h3>🔬 <a href="https://github.com/mahfujr403/OncoVision">OncoVision AI</a></h3>
-      <p><b>Enterprise Histopathology Platform + Integrated Clinical LLM Copilot</b></p>
-      <p>An end-to-end clinical decision-support ecosystem integrating deep vision ensembles with a specialized cancer intelligence and clinical conversational copilot that interprets diagnostic predictions, answers oncology queries, and provides verifiable medical citations.</p>
+      <p><b>Full-Stack Histopathology Research Platform + RAG Knowledge Assistant</b></p>
+      <p>An end-to-end research / decision-support prototype (not clinically validated) combining a deep-learning ensemble with a RAG assistant that explains predictions and answers oncology questions with references to its knowledge base.</p>
       <ul>
         <li><b>Deep Vision Ensemble:</b> Multi-model ensemble (MobileNetV2, DenseNet121, EfficientNetV2B0 + ResNet50 fusion) with calibrated confidence scoring for Lung and Colon cancer biopsy slides.</li>
         <li><b>Integrated Clinical LLM Copilot:</b> Grounded medical assistant powered by <b>Google Gemini LLM & Domain-Specific RAG</b>; translates raw model prediction confidences into structured, natural-language clinical rationales.</li>
-        <li><b>Medical Safety & Verification:</b> Strict safety boundary layers eliminating clinical hallucinations, enforcing verifiable source citations from medical literature.</li>
+        <li><b>Grounding & Safety:</b> Answers grounded in retrieved knowledge-base passages with source references; every output is labelled as AI-generated and not a diagnosis.</li>
         <li><b>Edge Optimization (88% Reduction):</b> Heavy TensorFlow models quantized to <b>TFLite</b> with dynamic runtime weight loading from <b>Hugging Face Hub</b>.</li>
         <li><b>Production Stack:</b> React 19 + TypeScript on Netlify CDN; FastAPI + Neon PostgreSQL on Render; automated PDF diagnostic reports & CSV export analytics.</li>
       </ul>
@@ -185,13 +183,11 @@ I am a **Machine Learning Research Engineer** and **Full-Stack AI Developer** ho
     <td width="50%" valign="top">
       <h3>🐟 <a href="https://ieeexplore.ieee.org/abstract/document/11491711">Aquatic Disease Detection & Epidemiology AI</a></h3>
       <p><b>Scalable Deep Learning Framework for Aquatic Disease & Resilience</b></p>
-      <p>A scalable computer vision diagnostic framework engineered for real-time aquatic epidemiology, outbreak prevention, and sustainable aquaculture health monitoring.</p>
+      <p>A deployed image-classification system that identifies 7 fish disease classes from photos to support aquaculture health monitoring.</p>
       <ul>
-        <li><b>Computer Vision Detection:</b> Automated identification and classification of aquatic pathogen symptoms and fish diseases across unconstrained underwater conditions.</li>
-        <li><b>Epidemiological Outbreak Prevention:</b> Early-warning detection pipeline mitigating rapid disease transmission in commercial aquaculture environments.</li>
-        <li><b>Environmental Resilience:</b> Integrates environmental water-quality indicators with visual disease severity scoring for proactive intervention.</li>
+        <li><b>Computer Vision Detection:</b> Feature-fusion model (EfficientNetV2B0 + ResNet50) reporting 99.71% accuracy in the published study.</li>
         <li><b>Scholarly Recognition:</b> Published at the <b>2025 28th IEEE ICCIT</b> (International Conference on Computer and Information Technology).</li>
-        <li><b>Low-Latency Edge Deployment:</b> Optimized for rapid edge inference on embedded aquaculture sensors and mobile field cameras.</li>
+        <li><b>Lightweight Deployment:</b> TFLite model loaded from Hugging Face Hub, served with Flask + Gunicorn on Render, with prediction history and user feedback.</li>
       </ul>
       <p>
         <a href="https://ieeexplore.ieee.org/abstract/document/11491711"><img src="https://img.shields.io/badge/IEEE_Xplore-Research_Paper-00629B?style=flat-square&logo=ieee&logoColor=white" alt="IEEE Paper" /></a>
@@ -222,10 +218,9 @@ I am a **Machine Learning Research Engineer** and **Full-Stack AI Developer** ho
       <p><b>High-Performance Algorithmic Problem Solving</b></p>
       <p>Rigorous computer science foundation built through algorithmic problem-solving competitions and high-pressure regional programming contests.</p>
       <ul>
-        <li><b>ICPC Asia Dhaka Regional 2023:</b> Qualified and competed as an Onsite Regionalist representing Varendra University.</li>
+        <li><b>ICPC Asia Dhaka Regional 2023:</b> Qualified and competed onsite representing Varendra University.</li>
         <li><b>ICPC Preliminary Contest 2023:</b> Qualified with high accuracy across challenging algorithmic problem sets.</li>
         <li><b>Core Focus:</b> Advanced Graph Theory, Dynamic Programming, Tree Algorithms, Computational Geometry, and Number Theory in C++ (STL).</li>
-        <li><b>Application to ML:</b> Direct translation of computational complexity optimization into sub-millisecond tensor preprocessing and spatial convolution routines.</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/ICPC-Asia_Dhaka_Regional_2023-F05032?style=flat-square&logo=codeforces&logoColor=white" alt="ICPC" />
@@ -244,7 +239,7 @@ I am a **Machine Learning Research Engineer** and **Full-Stack AI Developer** ho
   * **Core Foundations:** Machine Learning, Computer Vision, Artificial Intelligence, Algorithms & Complexity, Database Systems, Object-Oriented Architecture.
 * 🏆 **The 2023 ICPC Asia Dhaka Regional Contest**
   * **Organization:** ICPC Foundation
-  * *Honors:* Qualified and competed as an Onsite Regional Finalist representing Varendra University under rigorous timed conditions.
+  * *Honors:* Qualified and competed as an onsite contestant representing Varendra University under rigorous timed conditions.
 * 🎖️ **ICPC Asia Dhaka Regional Preliminary Contest (2023)**
   * *Honors:* Successfully ranked and qualified through competitive problem-solving accuracy.
 
@@ -260,7 +255,7 @@ I am always keen to collaborate on cutting-edge **Deep Learning research**, **Me
 | :--- | :--- |
 | 🌐 **Live Portfolio** | [md-mahfujur-rahman.vercel.app](https://md-mahfujur-rahman.vercel.app) |
 | 💼 **LinkedIn** | [/in/mahfujr403](https://www.linkedin.com/in/mahfujr403/) |
-| 🎓 **Google Scholar** | [Md. Mahfujur Rahman (13+ Citations)](https://scholar.google.com/citations?user=ssuw-WEAAAAJ&hl=en) |
+| 🎓 **Google Scholar** | [Md. Mahfujur Rahman (15+ Citations)](https://scholar.google.com/citations?user=ssuw-WEAAAAJ&hl=en) |
 | 🔬 **ResearchGate** | [Md-Mahfujur-Rahman-16](https://www.researchgate.net/profile/Md-Mahfujur-Rahman-16) |
 | 🐙 **GitHub** | [@mahfujr403 (GitHub Pro)](https://github.com/mahfujr403) |
 | 📧 **Email** | [mahfujr403@gmail.com](mailto:mahfujr403@gmail.com) |
