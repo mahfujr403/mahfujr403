@@ -14,7 +14,7 @@ Classifies histopathology images into five lung and colon tissue classes. **Rese
 
 - FastAPI backend with role-based JWT access, rotating refresh tokens and Alembic migrations
 - Weighted ensemble of TensorFlow Lite models that reports how far the models agree
-- More than 750 backend tests. GitHub Actions runs tests, type checks and Docker builds
+- More than 1,200 backend tests. GitHub Actions runs tests, type checks and Docker builds
 
 ### [Aquatic Disease Classifier](https://github.com/mahfujr403/Aquatic-Epidemiology---Fish-Disease-Classification)
 
