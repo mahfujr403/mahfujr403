@@ -2,7 +2,7 @@
 
 **Machine Learning Engineer, focused on computer vision and model deployment.** Cumilla, Bangladesh.
 
-I build computer vision models into web applications that people can open and test. I have co-authored 10 peer-reviewed conference papers (7 IEEE, 3 Springer), two as first author.
+I train computer vision models and build them into web applications that people can open and test. I have co-authored 10 peer-reviewed conference papers (7 IEEE, 3 Springer), two as first author.
 
 [Portfolio](https://md-mahfujur-rahman.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mahfujr403/) · [Google Scholar](https://scholar.google.com/citations?user=ssuw-WEAAAAJ) · [ResearchGate](https://www.researchgate.net/profile/Md-Mahfujur-Rahman-16)
 
@@ -12,6 +12,7 @@ I build computer vision models into web applications that people can open and te
 
 Classifies histopathology images into five lung and colon tissue classes. **Research prototype, not clinically validated.** [Live demo](https://oncovision-live.netlify.app/)
 
+- I trained the models for our ICCIT 2025 paper, then built this application around them as a personal project
 - FastAPI backend with role-based JWT access, rotating refresh tokens and Alembic migrations
 - Weighted ensemble of TensorFlow Lite models that reports how far the models agree
 - More than 1,200 backend tests. GitHub Actions runs tests, type checks and Docker builds
@@ -20,6 +21,7 @@ Classifies histopathology images into five lung and colon tissue classes. **Rese
 
 Classifies fish photos into seven classes with a Flask application and a TensorFlow Lite model. [Live demo](https://fish-disease.onrender.com)
 
+- I trained the models for our ICCIT 2025 paper on fish disease, then built this application as a personal project
 - ResNet50 and EfficientNetV2 feature-fusion model, downloaded from Hugging Face Hub when needed
 - User accounts, prediction history, image storage and a feedback review page
 
